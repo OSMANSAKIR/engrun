@@ -76,6 +76,16 @@ p { margin: 0; }
 }
 .topbar .wrap { display: flex; align-items: center; gap: 10px; padding-block: 10px; }
 .logo { display: block; height: 26px; width: auto; }
+/* Kardeş uygulamaya giden düğme, CSRUN'un tasarım diliyle: koyu kabuk, mavi ">_" işareti, IBM Plex Mono, keskin köşe, gölgesiz. */
+.sib-csrun {
+  display: inline-flex; align-items: center; gap: 7px; height: 28px; padding: 0 9px 0 0; border-radius: 0;
+  background: #161616; color: #f4f4f4; border: 1px solid #393939; text-decoration: none;
+  font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; font-weight: 600; font-size: 12.5px; letter-spacing: .08em; line-height: 1;
+}
+.sib-csrun .mk { display: inline-grid; place-items: center; width: 26px; height: 26px; background: #0f62fe; color: #fff; font-size: 11px; letter-spacing: 0; }
+.sib-csrun:hover { background: #262626; }
+.sib-csrun:focus-visible { outline: 2px solid #0f62fe; outline-offset: 2px; }
+@media (max-width: 400px) { .topbar .pill .lbl { display: none; } }
 .pill {
   display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border-radius: 999px;
   background: var(--surface); border: 1px solid var(--line); font-size: 13px; white-space: nowrap;
